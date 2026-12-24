@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Puzzles &amp; Sluts — League HQ (2018–2026)</title>
+    <meta
+      name="description"
+      content="Official all-time fantasy football analytics, trophy room, H2H rivalry explorer, record book, and keeper archive for Puzzles & Sluts (2018–2026)."
+    />
+    <meta name="color-scheme" content="dark" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('ps-color-scheme');
+          var scheme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          var meta = document.querySelector('meta[name="color-scheme"]');
+          if (meta) meta.setAttribute('content', scheme);
+        } catch (e) {}
+      })();
+    </script>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b111b'/%3E%3Crect x='3' y='3' width='58' height='58' rx='11' fill='none' stroke='%2310b981' stroke-width='3'/%3E%3Cpath d='M20 16h24v12c0 8-5 14-12 15-7-1-12-7-12-15V16z' fill='%23f59e0b'/%3E%3Cpath d='M13 18h7v9c-4 0-7-3-7-7v-2zm38 0h-7v9c4 0 7-3 7-7v-2z' fill='%23fbbf24'/%3E%3Crect x='28' y='41' width='8' height='7' fill='%23d97706'/%3E%3Crect x='21' y='47' width='22' height='5' rx='2' fill='%2310b981'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#app">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="header-top">
+          <a href="#overview" class="brand" aria-label="Puzzles & Sluts League HQ Home">
+            <span class="brand-emblem" aria-hidden="true">
+              <svg viewBox="0 0 28 28" width="24" height="24" fill="none">
+                <path
+                  d="M8 5h12v6.5c0 4.2-2.7 7.4-6 8-3.3-.6-6-3.8-6-8V5z"
+                  fill="currentColor"
+                />
+                <path
+                  d="M4.5 6.5H8v5c-2 0-3.5-1.5-3.5-3.5v-1.5zm19 0H20v5c2 0 3.5-1.5 3.5-3.5v-1.5z"
+                  fill="currentColor"
+                  opacity="0.7"
+                />
+                <rect x="12" y="19" width="4" height="3.2" fill="currentColor" opacity="0.85" />
+                <rect x="9" y="22" width="10" height="2.4" rx="1.2" fill="#10b981" />
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-title">PUZZLES &amp; SLUTS</span>
+              <span class="brand-sub">LEAGUE HQ &middot; EST. 2018</span>
+            </span>
+          </a>
+
+          <div class="header-actions">
+            <span id="sleeper-pill" class="sleeper-pill" title="Live Sleeper 2026 League Sync">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span class="sleeper-pill-text">Syncing Sleeper&hellip;</span>
+            </span>
+
+            <button
+              type="button"
+              id="theme-toggle"
+              class="theme-toggle"
+              aria-label="Switch to light mode"
+              title="Toggle light/dark theme"
+            >
+              <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2"></path>
+                <path d="M12 20v2"></path>
+                <path d="m4.93 4.93 1.41 1.41"></path>
+                <path d="m17.66 17.66 1.41 1.41"></path>
+                <path d="M2 12h2"></path>
+                <path d="M20 12h2"></path>
+                <path d="m6.34 17.66-1.41 1.41"></path>
+                <path d="m19.07 4.93-1.41 1.41"></path>
+              </svg>
+              <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+              </svg>
+              <span class="theme-label">Theme</span>
+            </button>
+          </div>
+        </div>
+
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="#overview" data-route="overview" class="nav-link">Command Center</a>
+          <a href="#analytics" data-route="analytics" class="nav-link">Analytics &amp; Charts</a>
+          <a href="#rivals" data-route="rivals" class="nav-link">Rivals &amp; H2H</a>
+          <a href="#records" data-route="records" class="nav-link">Record Book</a>
+          <a href="#managers" data-route="managers" class="nav-link">Managers</a>
+          <a href="#keepers" data-route="keepers" class="nav-link">Keepers &amp; Drafts</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="app" class="app-main" tabindex="-1"></main>
+
+    <div id="live-status" class="sr-only" role="status" aria-live="polite"></div>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-meta">
+          <span class="footer-brand">Puzzles &amp; Sluts Fantasy Football League</span>
+          <span class="footer-rules">Official Format: Top 4 Playoffs &middot; #5&ndash;#8 Reg Season &middot; #9 vs #10 Toilet Bowl</span>
+        </div>
+        <div class="footer-links">
+          <span id="footer-stats" class="mono">9 Seasons &middot; 693 Games (2018&ndash;2026)</span>
+          <a
+            href="https://docs.google.com/spreadsheets/d/1NyIPbrHk_Divwnt1K2fAjHSX8MGDUXYl/edit"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-sheet-link"
+          >
+            Master Google Sheet &nearr;
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <dialog id="lightbox" class="lightbox" closedby="any" aria-labelledby="lightbox-title">
+      <div class="lightbox-header">
+        <h2 id="lightbox-title" class="lightbox-title">Draft Board</h2>
+        <div class="lightbox-controls">
+          <button type="button" id="lightbox-prev" class="icon-btn" aria-label="Previous photo">&larr;</button>
+          <button type="button" id="lightbox-next" class="icon-btn" aria-label="Next photo">&rarr;</button>
+          <button type="button" id="lightbox-close" class="icon-btn close-btn" aria-label="Close dialog">&times;</button>
+        </div>
+      </div>
+      <figure class="lightbox-body">
+        <img id="lightbox-img" src="" alt="" />
+        <figcaption id="lightbox-caption" class="lightbox-caption"></figcaption>
+      </figure>
+    </dialog>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
